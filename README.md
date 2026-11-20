@@ -1,7 +1,7 @@
 -------------------
-# Compute phenotypes in Women's Health Initiative in R
+# Analysis code for Grassmann et al. Breast Cancer Risk After Single and Multiple Benign Breast Disease Diagnoses in Women
 ## Author: Dr. Felix Grassmann, Karolinska Institutet, MEB
-## Variable and data table names as retrieved from dbGAP (accession phs0002000.v11.p3)
-## Date: 2019-04-26
+## Variable and data table names my be changed to protect privacy
+## Date: 2026-11-26
 ## Version: 1.0
 -------------------
